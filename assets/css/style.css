@@ -373,6 +373,15 @@ body:not(.dark) .header-nav .nav a:hover {
   }
 }
 
+/* Narrow phones: keep header name on one line */
+@media (max-width: 360px) {
+  .header-container { padding: 0 12px; }
+  .header-logo, .header-right { gap: 6px; }
+  .logo-name { font-size: 14px; }
+  .logo-name, .logo-title { white-space: nowrap; }
+  .btn-header-cv { padding: 7px 10px; }
+}
+
 /* Section animations active in continuous scroll */
 
 /* Keyframes removed - now using CSS transitions for smoother performance */
@@ -769,7 +778,7 @@ body:not(.dark) .header-nav .nav a:hover {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: 100%;
+  width: auto; /* 100% + .row negative margins shifts hero left */
   min-height: calc(100vh - 140px);
   position: relative;
   z-index: 1;
@@ -6906,12 +6915,6 @@ body:not(.dark) .skeleton-card {
 
   /* --- GitHub stats in sidebar: ensure visibility --- */
   /* --- Home section: compact on small mobile --- */
-  .home .home-img {
-    max-width: 160px;
-  }
-  .home .home-img img {
-    height: 160px;
-  }
   .hello {
     font-size: 22px;
   }
