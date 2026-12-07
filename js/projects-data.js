@@ -50,12 +50,12 @@ const projectsData = [
     title: "HPT D-DAY 2026 AI Chatbot",
     category: "llm",
     summary:
-      "Bilingual (Vietnamese and English) AI chatbot for HPT D-DAY 2026 that answered 141 questions during the one-day event on 15 October 2026 in Ho Chi Minh City. A Google Gemini agent queries live Google Sheets tools, answers only from official event data and suggests follow-up questions. I designed and built it in n8n.",
+      "Bilingual (Vietnamese and English) AI chatbot for HPT D-DAY 2026 that answered 1,000+ questions during the one-day event on 15 October 2026 in Ho Chi Minh City. A Google Gemini agent queries live Google Sheets tools, answers only from official event data and suggests follow-up questions. I designed and built it in n8n.",
     problem:
       "Attendees of HPT D-DAY 2026 needed instant, correct answers about the event overview, the agenda, the speakers and the booths, in Vietnamese or English. A wrong answer would damage the event experience, and the organizers needed to change content during the event without touching code. The 2025 chatbot solved this with a vector store; the 2026 version needed to be easier to update, easier to guide and more helpful per answer.",
     solution:
       "I rebuilt the chatbot as a tool-calling agent in n8n. A Google Gemini model reads the event data from Google Sheets as live tools, so organizers edit a sheet and the bot answers with the new data at once. The prompt enforces grounding: the agent answers only from that data and says it has no information when data is missing. It detects the visitor's language, uses only the matching Vietnamese or English columns and never mixes them. It matches queries without diacritics and with Vietnamese and English aliases (agenda, schedule, session; booth, exhibitor, partner), and it receives the current date and time with every request. Each reply is structured JSON with an answer and two to four suggested follow-up questions in the same language. A memory window keeps the last 10 messages for each visitor, an input guard answers empty messages without calling the model, and the webhook accepts requests only from the event website.",
-    heroMetric: { value: "141", label: "Questions on Event Day" },
+    heroMetric: { value: "1,000+", label: "Questions on Event Day" },
     stack: [
       "n8n",
       "Google Gemini",
@@ -65,7 +65,7 @@ const projectsData = [
       "Structured Output",
     ],
     impact: [
-      { label: "Volume", value: "141 questions answered on event day" },
+      { label: "Volume", value: "1,000+ questions answered on event day" },
       {
         label: "Grounding",
         value: "Answers only from event data, says so when data is missing",
@@ -75,7 +75,7 @@ const projectsData = [
       { label: "Ops", value: "Content updated in Google Sheets, no code" },
     ],
     results:
-      "It answered 141 questions during the one-day event on 15 October 2026 in Ho Chi Minh City. For context, the 2025 edition was held in Hanoi and its chatbot handled 850+ questions, so the two numbers come from different events in different cities. The workflow is locked to the D-DAY website origin. Compared with the 2025 chatbot, it removes the vector store, reads live sheet data, replies in a structured format with follow-up suggestions, and remembers the conversation per visitor.",
+      "It answered 1,000+ questions during the one-day event on 15 October 2026 in Ho Chi Minh City. The workflow is locked to the D-DAY website origin. Compared with the 2025 chatbot, it removes the vector store, reads live sheet data, replies in a structured format with follow-up suggestions, and remembers the conversation per visitor.",
     link: null,
     github: null,
     image: "./assets/images/portfolio/Chatbot D-Day 2026.webp",
