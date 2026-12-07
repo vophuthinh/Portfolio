@@ -127,7 +127,7 @@ Full-stack Vietnamese website that builds Tử Vi Đẩu Số (Purple Star Astro
 - Live: https://menhban.io.vn/
 
 ### 7. HPT D-DAY 2026 AI Chatbot
-Bilingual (Vietnamese and English) AI chatbot for HPT D-DAY 2026, built by Vo Phu Thinh in n8n. It answered 1,000+ questions during the one-day event on 15 October 2026 in Ho Chi Minh City. A Google Gemini agent reads the event data from Google Sheets as live tools, answers only from official event data and says so when data is missing, detects the visitor's language, and returns a structured reply with 2 to 4 suggested follow-up questions. It keeps a 10-message memory per visitor, guards against empty input and accepts requests only from the event website. Compared with the 2025 chatbot it replaces the vector store with live sheet tools.
+1,000+ questions answered in one day. Vo Phu Thinh built the bilingual (Vietnamese and English) AI chatbot for HPT D-DAY 2026 in Ho Chi Minh City: a Google Gemini AI agent in n8n that reads live Google Sheets, answers only from official event data and suggests what to ask next. The event ran on 15 October 2026. The agent reads the event data from Google Sheets as live tools, answers only from official event data and says so when data is missing, detects the visitor's language, and returns a structured reply with 2 to 4 suggested follow-up questions. It keeps a 10-message memory per visitor, guards against empty input and accepts requests only from the event website. Compared with the 2025 chatbot it replaces the vector store with live sheet tools.
 - Stack: n8n, Google Gemini, Google Sheets, AI Agent, Tool Calling, Structured Output
 
 ### 8. Wealify Smart Finance (Potential Impact Award)

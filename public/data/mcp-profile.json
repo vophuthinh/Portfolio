@@ -172,7 +172,7 @@
     {
       "title": "HPT D-DAY 2026 AI Chatbot",
       "category": "llm",
-      "summary": "Bilingual AI chatbot for HPT D-DAY 2026 that answered 1,000+ questions during the one-day event on 15 October 2026: a Google Gemini agent with live Google Sheets tools, grounded answers and suggested follow-up questions, built in n8n by Vo Phu Thinh.",
+      "summary": "1,000+ questions answered in one day. Vo Phu Thinh built the bilingual (Vietnamese and English) AI chatbot for HPT D-DAY 2026 in Ho Chi Minh City: a Google Gemini AI agent in n8n that reads live Google Sheets, answers only from official event data and suggests what to ask next.",
       "problem": "Attendees needed instant, correct answers about the event, agenda, speakers and booths in Vietnamese or English, and organizers needed to update content without code.",
       "solution": "Rebuilt the 2025 chatbot as a tool-calling n8n agent: Gemini reads the event data from Google Sheets as live tools, answers only from event data, detects language, returns structured replies with follow-up questions, keeps a 10-message memory per visitor and guards empty input.",
       "stack": ["n8n", "Google Gemini", "Google Sheets", "AI Agent", "Tool Calling", "Structured Output"],

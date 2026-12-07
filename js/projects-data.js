@@ -50,7 +50,7 @@ const projectsData = [
     title: "HPT D-DAY 2026 AI Chatbot",
     category: "llm",
     summary:
-      "Bilingual (Vietnamese and English) AI chatbot for HPT D-DAY 2026 that answered 1,000+ questions during the one-day event on 15 October 2026 in Ho Chi Minh City. A Google Gemini agent queries live Google Sheets tools, answers only from official event data and suggests follow-up questions. I designed and built it in n8n.",
+      "1,000+ questions answered in one day. I built the bilingual (Vietnamese and English) AI chatbot for HPT D-DAY 2026 in Ho Chi Minh City: a Google Gemini AI agent in n8n that reads live Google Sheets, answers only from official event data and suggests what to ask next.",
     problem:
       "Attendees of HPT D-DAY 2026 needed instant, correct answers about the event overview, the agenda, the speakers and the booths, in Vietnamese or English. A wrong answer would damage the event experience, and the organizers needed to change content during the event without touching code. The 2025 chatbot solved this with a vector store; the 2026 version needed to be easier to update, easier to guide and more helpful per answer.",
     solution:
