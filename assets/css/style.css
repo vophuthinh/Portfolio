@@ -9886,3 +9886,38 @@ body:not(.dark) #roi-savings-monthly {
 .stat-label {
   font-size: 11px !important;
 }
+
+/* Second audit pass */
+.filter-btn.active,
+.filter-btn:hover {
+  text-shadow: none !important;
+}
+.roi-per-k s {
+  opacity: 1;
+}
+.project-actions .btn-internal-card {
+  color: #ffffff;
+  opacity: 1;
+}
+
+/* Full-width sections, not cards inside cards */
+.inference-receipt-wrapper {
+  padding: 0;
+}
+.inference-receipt,
+body:not(.dark) .inference-receipt {
+  max-width: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+.roi-savings-hero,
+.skills .frontier-badge,
+body:not(.dark) .skills .frontier-badge {
+  padding-inline: 0;
+  border: 0;
+  border-top: 1px solid var(--border-subtle);
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
